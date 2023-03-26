@@ -2,7 +2,7 @@ An application template is basically an application, where some information is s
 
 # How to create a template
 
-If you want to create (and possibly [share](https://ketarin.org/forum/forum/7-templates/) application templates, you can export an existing application as template by choosing `Application Template` as output file type for `File` → `Export`. After that, you can add `placeholders` to the exported XML. When a user imports an application template with `placeholders`, he will be asked to insert values for them. To add a `placeholder`, just add `<placeholder name="This will be shown to the user" />` to the exported XML where the replacement content should appear. You can add as many as you like. The user will only be prompted once for multiple `placeholders` with the same name. The following attributes for the `placeholder` XML element are available:
+If you want to create (and possibly [share](https://ketarin.org/forum/forum/7-templates/)) application templates, you can export an existing application as template by choosing `Application Template` as output file type for `File` → `Export`. After that, you can add `placeholders` to the exported XML. When a user imports an application template with `placeholders`, he will be asked to insert values for them. To add a `placeholder`, just add `<placeholder name="This will be shown to the user" />` to the exported XML where the replacement content should appear. You can add as many as you like. The user will only be prompted once for multiple `placeholders` with the same name. The following attributes for the `placeholder` XML element are available:
 
 | Name | Description | Version Required |
 | --- | --- | --- |
