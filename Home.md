@@ -16,7 +16,7 @@ Ketarin is a small application which automatically **updates** and optionally **
 * [[Interface customisation]]
 * [[Special variables]]
 * [[Functions]]
-* [[Commands|Commands / Scripting]]
+* [[Commands and Scripting]]
 * [[Troubleshooting downloads]]
 * [[Setup instructions]]
 * [[Command line arguments]]
