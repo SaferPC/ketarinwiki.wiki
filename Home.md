@@ -23,6 +23,6 @@ Ketarin is a small application which automatically **updates** and optionally **
 * [[Templates]]
 * [[Portability]]
 
-=== Further reading ===
+## Further reading
 * [Ketarin Tutorial (Italian) by MegaLab.it](http://www.megalab.it/4144)
 * [Ketarin Tutorial (English) by deranjer](http://aproductivelife.blogspot.com/2010/03/using-ketarin-to-automatically-update.html)
